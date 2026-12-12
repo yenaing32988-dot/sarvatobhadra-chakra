@@ -1,4 +1,4 @@
-const C='sbc-v44';
+const C='sbc-v47';
 const assets=['./','./index.html','./ephemeris.js','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png','./icon-180.png','./recover.html'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(assets.map(a=>new Request(a,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>/^sbc-v\d+$/.test(k)&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

@@ -1,0 +1,10 @@
+V15.0: interpolation audit against direct Swiss Ephemeris Moshier/Lahiri calculation, 1200 seeded random UTC instants, 9600 comparisons. Not independent astronomical validation. Arcseconds of longitude:
+Sun: max 0.003, mean 0.001
+Moon: max 0.554, mean 0.086
+Mars: max 0.002, mean 0.001
+Mercury: max 0.322, mean 0.005
+Jupiter: max 0.290, mean 0.001
+Venus: max 0.004, mean 0.001
+Saturn: max 0.002, mean 0.001
+Rahu: max 0.002, mean 0.001
+Ketu derived from Rahu. Traditional chart and Vedha not validated.
